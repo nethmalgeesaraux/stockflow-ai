@@ -1,0 +1,13 @@
+
+{
+  "name": "stockflow-ai",
+  "version": "1.0.0",
+  "private": true,
+  "description": "AI-powered multi-tenant inventory and business management SaaS platform",
+  "packageManager": "pnpm@12.23.0",
+  "scripts": {
+    "dev": "pnpm --parallel --filter './apps/*' dev",
+    "build": "pnpm --recursive build",
+    "lint": "pnpm --recursive lint"
+  }
+}
